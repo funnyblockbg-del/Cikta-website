@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    font-family: sans-serif;
+    color: #202122;
+    background-color: #ffffff;
+  }
+  a {
+    color: #3366cc;
+    text-decoration: none;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+  .wiki-serif {
+    font-family: 'Linux Libertine', 'Georgia', 'Times New Roman', serif;
+  }
+  code,
+  pre {
+    font-family: monospace, monospace;
+    color: #202122;
+  }
+}
